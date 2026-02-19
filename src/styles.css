@@ -1,0 +1,168 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #0f172a;
+  background: #f1f5f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+}
+
+.sidebar {
+  padding: 2rem 1.2rem;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.sidebar h1 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.sidebar p {
+  color: #cbd5e1;
+  margin-bottom: 1.5rem;
+}
+
+.tab-btn {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 0.65rem 0.8rem;
+  margin-bottom: 0.5rem;
+  background: transparent;
+  color: #e2e8f0;
+  cursor: pointer;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background: #1e293b;
+}
+
+.content-area {
+  padding: 1.5rem;
+}
+
+.topbar {
+  margin-bottom: 1rem;
+}
+
+.topbar input {
+  width: min(500px, 100%);
+  padding: 0.75rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.6rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid.one {
+  grid-template-columns: 1fr;
+}
+
+.grid.two {
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+}
+
+.grid.three {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.panel,
+.stats-card {
+  background: white;
+  border-radius: 0.85rem;
+  padding: 1rem;
+  box-shadow: 0 1px 2px rgb(15 23 42 / 0.12);
+}
+
+.stats-card h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.stats-card p {
+  margin-top: 0;
+  color: #64748b;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.field input,
+.field select {
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  padding: 0.55rem;
+}
+
+.primary,
+.danger {
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  cursor: pointer;
+  color: white;
+}
+
+.primary {
+  background: #2563eb;
+}
+
+.danger {
+  background: #dc2626;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.55rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.settings-list {
+  margin: 0;
+  padding-left: 1rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    padding-bottom: 0.8rem;
+  }
+}
